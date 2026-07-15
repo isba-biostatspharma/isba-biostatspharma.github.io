@@ -9,8 +9,6 @@ project:
     - "js/**"
     - "lib/**"
     - "docs/**"
-    - "2023 Paper Winners Webinar .docx (4).pdf"
-    - "ISBA_BoP_Jan_2020.pdf"
 
 format:
   html:

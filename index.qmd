@@ -84,7 +84,7 @@ Noirrit Chandra (University of Texas at Dallas) presented his paper entitled: "B
 
 Rodney Sparapani (Medical College of Wisconsin) presented his paper entitled: "Nonparametric failure time: Time-to-event machine learning with heteroskedastic Bayesian additive regression trees and low information omnibus Dirichlet process mixtures".
 
-[Webinar Details](2023%20Paper%20Winners%20Webinar%20.docx%20(4).pdf)
+[Webinar Details](https://github.com/isba-biostatspharma/isba-biostatspharma.github.io/blob/master/docs/2023%20Paper%20Winners%20Webinar.pdf)
 :::
 
 ```{=html}
