@@ -280,23 +280,11 @@ In odd numbered years, the award is presented for a paper published in a referee
           <h2>ISBA Biostats and Pharma Best Paper Awards</h2>
         </div>
 
-          <p>Submissions for the <b>2026 ISBA Biostats and Pharma Junior Researcher Award</b> and the <b>2026 ISBA Biostats and Pharma Best Paper Award</b> are now being accepted, and will remain open until the Fall of 2026 (detailed call and deadline forthcoming).<br><br>
-
-            Please prepare nominations as a single pdf file following the convention LASTNAME_FIRSTNAME.pdf so the file name corresponds to the nominee and then email them to isba.biostatspharma@gmail.com, provided the file is less than 25MB.
-
-            Please note:
-                       1. A manuscript may only be submitted to one of the two award categories.
-                       2. Nominees may only be nominated once across both award categories.
-                       3. Nominee submissions with coauthors do not disqualify the coauthors from being nominated for any award via a different submission.
-
-        </p>
-
-        <hr>
-        <h3>2026 ISBA Biostats and Pharma Junior Researcher Award</h3>
+        <h3>ISBA Biostats and Pharma Junior Researcher Award</h3>
         <p>The ISBA Biostats and Pharma Junior Researcher Award is to be awarded to a student or early career researcher who has made important original contributions to either the foundations, theoretical developments, and/or general methodology of Bayesian analysis in the field of biostatistics or pharmaceutical statistics, or that has solved a substantive applied problem that has potential to impact statistical practice in the biological and pharmaceutical sciences.</p>
 
           <hr>
-          <h3>2026 ISBA Biostats and Pharma Best Paper Award</h3>
+          <h3>ISBA Biostats and Pharma Best Paper Award</h3>
           <p>The ISBA Biostats and Pharma Best Paper Award is bestowed upon an individual or individuals based on their innovative use of Bayesian statistics to solve a high-impact problem in the biostatistical and pharmaceutical sciences.<br><br>
 
           In even numbered years, the award is presented for a paper published in a refereed journal that presents distinguished work performed by a collaborative team of statisticians and practitioners with regards to an application of Bayesian methods to an applied problem in the biological and pharmaceutical sciences.
